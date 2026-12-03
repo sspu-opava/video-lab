@@ -1,0 +1,65 @@
+[
+  {
+    "file": "ambience.wav",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "seconds": 8.0,
+    "peak_dbfs": -10.7,
+    "bytes": 768044
+  },
+  {
+    "file": "foley-click.wav",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "seconds": 0.22,
+    "peak_dbfs": -3.1,
+    "bytes": 21164
+  },
+  {
+    "file": "music.wav",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "seconds": 8.0,
+    "peak_dbfs": -17.59,
+    "bytes": 768044
+  },
+  {
+    "file": "voice-clean.wav",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "seconds": 8.0,
+    "peak_dbfs": -5.19,
+    "bytes": 768044
+  },
+  {
+    "file": "voice-clipped.wav",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "seconds": 8.0,
+    "peak_dbfs": -5.68,
+    "bytes": 768044
+  },
+  {
+    "file": "voice-noise.wav",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "seconds": 8.0,
+    "peak_dbfs": -5.12,
+    "bytes": 768044
+  },
+  {
+    "file": "voice-room.wav",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "seconds": 8.0,
+    "peak_dbfs": -4.84,
+    "bytes": 768044
+  }
+]

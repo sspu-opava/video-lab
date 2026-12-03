@@ -1,0 +1,9 @@
+# Stav ověření
+
+- JavaScript prošel syntaktickou kontrolou `node --check`.
+- Chromium/Playwright: přímá místní i syntetická HTTP adresa byly blokovány bezpečnostní politikou testovacího prostředí (ERR_BLOCKED_BY_ADMINISTRATOR). Kontrola proběhla na vložené kopii HTML, CSS a JS s vloženými snímky.
+- Ověřeno: metadata a výběr souboru, výpočet 12 s při 0,5×, výběr snímku s indexem 2 v režimu 25 fps, 10 % ztracených snímků pro 90 zobrazených a 10 ztracených, změna zvukové stopy, korekce −1,5 s a export SRT (shoda s původním SRT po odstranění koncových bílých znaků), PNG export 960 × 720, diagnostika 4/4, test 0 % a 100 %, změna motivu, pokrok, export MD/JSON, import JSON, mobilní šířka 390 px bez horizontálního přetečení a mobilní navigace. Žádné zachycené neošetřené výjimky stránky.
+- Metadata 12 multimediálních souborů ověřena FFprobe; snímky a WAV byly vytvořeny skutečným dekódováním FFmpeg.
+- Přehrávání relativních cest, změna tempa při skutečném přehrávání, fyzický poslech, načtení budoucích médií a obnovení localStorage po novém otevření nebyly v této kontrole ověřeny.
+- Webové modely nejsou VLC. Praktické kroky byly ověřeny v oficiální dokumentaci VLC Desktop 3.0, nikoliv spuštěním VLC. VLC v kontejneru není dostupný. Screenshoty jsou záměrně ponechány jako symbolické bloky.
+- Časové vzorkování v FRAME LAB je přesné na úrovni připravených snímků, ale časování animace v prohlížeči není kalibrované. Metadata jsou pro přiložené soubory, nikoli libovolný soubor vložený uživatelem. TRACK LAB přehrává extrahované stopy samostatně, bez synchronizace s obrazem; pro skutečný poslech s obrazem je určen MKV v VLC. DISPLAY LAB používá skutečný statický snímek a filtry Canvas, nikoli přesnou implementaci filtrů VLC. PNG export může být při otevření přes file:// omezen; použij lokální server.

@@ -1,0 +1,184 @@
+{
+  "media/audio/music.wav": {
+    "bytes": 768044,
+    "duration": 8.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "media/audio/voice-clean.wav": {
+    "bytes": 768044,
+    "duration": 8.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "media/audio/voice-noise.wav": {
+    "bytes": 768044,
+    "duration": 8.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "media/test/key-1-bg.mp4": {
+    "bytes": 26092,
+    "duration": 5.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "125",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/key-1-fg.mp4": {
+    "bytes": 53643,
+    "duration": 5.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "125",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/key-2-bg.mp4": {
+    "bytes": 80104,
+    "duration": 5.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "125",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/key-2-fg.mp4": {
+    "bytes": 117235,
+    "duration": 5.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "125",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/key-3-bg.mp4": {
+    "bytes": 88644,
+    "duration": 5.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "125",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/key-3-fg.mp4": {
+    "bytes": 168181,
+    "duration": 5.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "125",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/motion-50.mp4": {
+    "bytes": 432555,
+    "duration": 6.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "50/1",
+        "nb_frames": "300",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/tracking.mp4": {
+    "bytes": 24848,
+    "duration": 5.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "125",
+        "pix_fmt": "yuv420p"
+      }
+    ]
+  },
+  "media/test/ukazkovy-film.mp4": {
+    "bytes": 7672307,
+    "duration": 42.021333,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "1050",
+        "pix_fmt": "yuv420p"
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1,
+        "nb_frames": "1980"
+      }
+    ]
+  }
+}

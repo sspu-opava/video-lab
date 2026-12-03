@@ -1,0 +1,7 @@
+# Ověření LAB 03
+
+- JavaScript: syntaktická kontrola Node.js.
+- Chromium/Playwright: na vložené kopii HTML, CSS a JavaScriptu ověřeny volba velikosti záběru, přerámování, výška kamery, zámek ohniska (8 m → 100 mm), ovládání pohybu a časování, změna sekvence osy a přehrání, expozice (1/500 s → 10 % a 18° při 25 fps, zamezení 1/25 s při 50 fps), výchozí hodnoty, prázdný test 0/15 a správný test 15/15, export Markdown, export/import JSON, motiv a mobilní navigace; bez JS výjimek. Zkontrolovány náhledy titulní stránky a karet záběrů.
+- Bezpečnostní politika testovacího prostředí zablokovala přímý přístup k lokálnímu HTTP serveru (`ERR_BLOCKED_BY_ADMINISTRATOR`). Testovací kopie není totéž co skutečné načtení stránky z lokálního adresáře. Nebylo možné plně ověřit trvalý localStorage po novém otevření ani načtení budoucích videí a obrázků z místních cest.
+- Model je idealizovaná projekce s jednoduchým tříděním polygonů podle hloubky. V krajních situacích může vzniknout nepřesné překrytí povrchů; nejde o plný 3D renderer. Postavy a scéna jsou stylizované. Záběry K2–K4 demonstrují zejména směr pohledu, nikoli precizní OTS kompozici. Šipky vycházejí z projekce směru postav. Expozice je relativní matematický model s ilustrativní úpravou jasu, bez skutečného snímače, šumu a optiky.
+- Filmové klipy a finální prezentační snímky nejsou přiloženy. K dispozici jsou symbolické bloky a anglické prompty. Technické parametry a kontinuitu je nutné ověřit po jejich vytvoření.

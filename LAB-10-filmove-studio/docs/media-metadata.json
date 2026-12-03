@@ -1,0 +1,178 @@
+{
+  "compare.mp4": {
+    "bytes": 557907,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1"
+      }
+    ]
+  },
+  "compare.wav": {
+    "bytes": 672078,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "detail.mp4": {
+    "bytes": 1323312,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1"
+      }
+    ]
+  },
+  "detail.wav": {
+    "bytes": 672078,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "end.mp4": {
+    "bytes": 1465225,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1"
+      }
+    ]
+  },
+  "end.wav": {
+    "bytes": 672078,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "hook.mp4": {
+    "bytes": 1366170,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1"
+      }
+    ]
+  },
+  "hook.wav": {
+    "bytes": 672078,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "intro.mp4": {
+    "bytes": 1219024,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1"
+      }
+    ]
+  },
+  "intro.wav": {
+    "bytes": 672078,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "place.mp4": {
+    "bytes": 1299139,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1"
+      }
+    ]
+  },
+  "place.wav": {
+    "bytes": 672078,
+    "duration": 7.0,
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "ukazkovy-film.mp4": {
+    "bytes": 7672307,
+    "duration": 42.021333,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1"
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  }
+}
